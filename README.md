@@ -4,6 +4,8 @@
 
 Check monthly income, spending and cash flow, then follow a sale back to the ledger. Set targets, collect debts, schedule costs and calculate overtime and bonuses.
 
+**Business Studio** connects payroll, cash flow forecasts and receipt reconciliation in one financial dashboard. Run either Business Studio app independently or open the same local business in both. MiniMarket and Budget Manager share a local SQLite database. To move a business to another computer, create an encrypted backup and restore it manually on the destination.
+
 [Download Windows x64 ZIP](https://github.com/omerbenguigui/Budget-System/releases/download/v3.2.0/BudgetManager-3.2.0-win64.zip) · [Watch Studio · 2:52](https://raw.githubusercontent.com/omerbenguigui/Budget-System/main/docs/studio-tour.mp4) · [Chapters](docs/studio-tour.md) · [Hebrew subtitles](docs/studio-tour.he.srt) · [Setup and backup](studio/README.md)
 
 [![Explore Budget Manager Studio](docs/studio-tour.gif)](https://raw.githubusercontent.com/omerbenguigui/Budget-System/main/docs/studio-tour.mp4)
