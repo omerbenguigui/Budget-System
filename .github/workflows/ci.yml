@@ -1,0 +1,22 @@
+name: Build and test
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  console:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - if: runner.os == 'Linux'
+        run: gcc -std=c11 -Wall -Wextra -Werror -pedantic -fsanitize=address,undefined -no-pie Source.c -o BudgetManager -lm
+      - if: runner.os == 'Windows'
+        uses: microsoft/setup-msbuild@v2
+      - if: runner.os == 'Windows'
+        run: msbuild BudgetManager.sln /p:Configuration=Release /p:Platform=x64 /p:OutDir="$pwd/out/"
+      - run: python tests/test_app.py
