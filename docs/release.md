@@ -1,9 +1,7 @@
-## Monthly payroll, spending limits and offline reports
+Check monthly income, spending and cash flow, then follow a sale back to the ledger. Set targets, collect debts, schedule costs and calculate overtime and bonuses.
 
-[Watch the walkthrough](https://raw.githubusercontent.com/omerbenguigui/Budget-System/main/docs/walkthrough.mp4) · [Transcript](https://github.com/omerbenguigui/Budget-System/blob/main/docs/walkthrough.md)
+Download **BudgetManager-3.0.0-win64.zip**, extract it and start **BudgetManagerStudio.exe**. Keep its terminal open. Register a local account and try the sample business. The standalone BudgetManager.exe and Demo.cmd run the classic C console with separate saves.
 
-**Windows x64** — extract the Windows ZIP in a writable folder. Start Demo.cmd for sample data or run BudgetManager.exe for regular use. The standalone executable is identical to the copy in the ZIP. The binaries are unsigned.
+The Windows builds are unsigned. Check SHA256SUMS.txt before launching. Keep a backup of existing data. Online transfers require a separate verified email account, a manual upload and the encryption passphrase on restore.
 
-**Visual Studio 2022** — extract Source code (zip) and open BudgetManager.sln with Desktop development with C++ installed.
-
-Keep private copies of old files. For legacy import into an empty ledger select the year and payroll month, then use I.
+[Watch the 2:24 tour](https://raw.githubusercontent.com/omerbenguigui/Budget-System/main/docs/studio-tour.mp4) · [Setup, security and limitations](https://github.com/omerbenguigui/Budget-System/blob/v3.0.0/studio/README.md)
