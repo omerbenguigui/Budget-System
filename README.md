@@ -1,8 +1,8 @@
-# Budget Manager 3.1
+# Budget Manager 3.2
 
 Check monthly income, spending and cash flow, then follow a sale back to the ledger. Set targets, collect debts, schedule costs and calculate overtime and bonuses.
 
-[Download Windows x64 ZIP](https://github.com/omerbenguigui/Budget-System/releases/download/v3.1.0/BudgetManager-3.1.0-win64.zip) · [Watch Studio · 2:40](https://raw.githubusercontent.com/omerbenguigui/Budget-System/main/docs/studio-tour.mp4) · [Chapters](docs/studio-tour.md) · [Hebrew subtitles](docs/studio-tour.he.srt) · [Setup and backup](studio/README.md)
+[Download Windows x64 ZIP](https://github.com/omerbenguigui/Budget-System/releases/download/v3.2.0/BudgetManager-3.2.0-win64.zip) · [Watch Studio · 2:52](https://raw.githubusercontent.com/omerbenguigui/Budget-System/main/docs/studio-tour.mp4) · [Chapters](docs/studio-tour.md) · [Hebrew subtitles](docs/studio-tour.he.srt) · [Setup and backup](studio/README.md)
 
 [![Explore Budget Manager Studio](docs/studio-tour.gif)](https://raw.githubusercontent.com/omerbenguigui/Budget-System/main/docs/studio-tour.mp4)
 
@@ -15,6 +15,35 @@ Budget Manager and MiniMarket open different views of the same Studio database u
 Run this app alone or open it alongside [the companion app](https://github.com/omerbenguigui/MiniMarket-C-Project). In the sample business, sell an item at Checkout, then open **Sales & loyalty → Ledger** next to the receipt. Review the original sale, cost, refund and value returned to stock together. Select **View receipt** to check the original payment.
 
 When both apps are open, a banner flags new records in the same business. Choose **Review changes** when ready. [Read the two-window guide](studio/README.md#two-windows-one-business).
+
+## Reports and data
+
+[Sample PDF](docs/sample-report.pdf) · [Inventory](docs/inventory.png) · [Receipt breakdown](docs/trace.png) · [Cloud dialog](docs/cloud.png)
+
+![Performance drill-down](docs/performance.png)
+
+In **Performance**, select a metric, then select a month to inspect the ledger. Use **Print / PDF** and choose Save as PDF. In **Inventory**, choose a branch and download its CSV. The sample PDF contains fictional records.
+
+```mermaid
+erDiagram
+ USERS ||--o{ ROLES : holds
+ FIRMS ||--o{ ROLES : grants
+ FIRMS ||--o{ SYNC : tracks
+ FIRMS {
+   integer id PK
+   text name
+   text doc
+   integer version
+ }
+ SYNC {
+   integer firm FK
+   text uid
+   integer slot
+   integer version
+ }
+```
+
+Each firm stores a versioned JSON document containing stock lots, receipts and ledger entries. For a transfer, open **Cloud** on the source computer, upload the selected business, then choose **Cloud restore** under a local login on the destination. Compare the latest receipt and balances before editing. [Detailed instructions](studio/README.md#moving-to-another-computer).
 
 ## Classic C console
 

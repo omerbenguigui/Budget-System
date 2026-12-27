@@ -81,3 +81,7 @@ Give Morgan employee access for checkout. Review the activity log to see who cha
 ## 02:32 · Back up securely
 
 Keep businesses separate. Owners can upload an encrypted copy manually. Keep the passphrase to restore on another PC.
+
+## 02:40 · Explore cash flow
+
+Switch between income, costs, profit and cash. Select a month to inspect the ledger. Use Print to save a PDF.
