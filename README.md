@@ -1,5 +1,7 @@
 # Budget Manager 3.2
 
+[Portfolio](https://omer-benguigui.impressiveoak17.chatgpt.site/#budget) · [עברית](https://omer-benguigui.impressiveoak17.chatgpt.site/he.html#budget) · [Video with captions](https://omer-benguigui.impressiveoak17.chatgpt.site/?tour=budget#budget) · [LinkedIn](https://www.linkedin.com/in/omer-benguigui-04296835a/)
+
 Check monthly income, spending and cash flow, then follow a sale back to the ledger. Set targets, collect debts, schedule costs and calculate overtime and bonuses.
 
 [Download Windows x64 ZIP](https://github.com/omerbenguigui/Budget-System/releases/download/v3.2.0/BudgetManager-3.2.0-win64.zip) · [Watch Studio · 2:52](https://raw.githubusercontent.com/omerbenguigui/Budget-System/main/docs/studio-tour.mp4) · [Chapters](docs/studio-tour.md) · [Hebrew subtitles](docs/studio-tour.he.srt) · [Setup and backup](studio/README.md)
