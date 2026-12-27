@@ -46,30 +46,38 @@ Open the ledger after checkout. The sale and the cost of the goods appear separa
 
 Review Jamie’s points. Find the receipt and refund only the milk, leaving the rest of the sale intact.
 
-## 01:28 · Price a promotion
+## 01:28 · Two windows
+
+Open the same local business in the other app. Choose Review changes to see the new entries without retyping the sale.
+
+## 01:36 · Check receipt 35
+
+The 7.20 refund leaves 20.70 in cash. After returning 6 in stock value, the remaining goods cost 17 and gross profit is 3.70.
+
+## 01:44 · Price a promotion
 
 Choose a product and set a quantity discount. Compare the offer with the two-for-one bread deal.
 
-## 01:36 · Reconcile stock
+## 01:52 · Reconcile stock
 
 Move six units to Riverside. When a physical count differs, explain the adjustment so the team can review it.
 
-## 01:44 · Compare suppliers
+## 02:00 · Compare suppliers
 
 West Farm charges 18 with a three-day lead time. Hill Foods costs one more but delivers in a day.
 
-## 01:52 · Receive delivery
+## 02:08 · Receive delivery
 
 Check the 12 units against the order before receiving them. Record whether the supplier has been paid.
 
-## 02:00 · Prepare for demand
+## 02:16 · Prepare for demand
 
 Check recent demand alongside weekday and quarter patterns. Adjust for a holiday before ordering.
 
-## 02:08 · Review permissions
+## 02:24 · Review permissions
 
 Give Morgan employee access for checkout. Review the activity log to see who changed the business records.
 
-## 02:16 · Back up securely
+## 02:32 · Back up securely
 
 Keep businesses separate. Owners can upload an encrypted copy manually. Keep the passphrase to restore on another PC.
