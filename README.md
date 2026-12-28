@@ -1,14 +1,14 @@
 # Budget Manager 3.2
 
-[Portfolio](https://omer-benguigui.impressiveoak17.chatgpt.site/#budget) · [עברית](https://omer-benguigui.impressiveoak17.chatgpt.site/he.html#budget) · [Full video · 2:52](https://omer-benguigui.impressiveoak17.chatgpt.site/budget.html) · [Direct MP4](https://raw.githubusercontent.com/omerbenguigui/Budget-System/main/docs/studio-tour.mp4) · [LinkedIn](https://www.linkedin.com/in/omer-benguigui-04296835a/)
+[Portfolio](https://omerbenguigui.github.io/portfolio/#budget) · [עברית](https://omerbenguigui.github.io/portfolio/he.html#budget) · [Full video · 2:52](https://omerbenguigui.github.io/portfolio/budget.html) · [Direct MP4](https://raw.githubusercontent.com/omerbenguigui/Budget-System/main/docs/studio-tour.mp4) · [LinkedIn](https://www.linkedin.com/in/omer-benguigui-04296835a/)
 
 Check monthly income, spending and cash flow, then follow a sale back to the ledger. Set targets, collect debts, schedule costs and calculate overtime and bonuses.
 
 **Business Studio** connects payroll, cash flow forecasts and receipt reconciliation in one financial dashboard. Run either Business Studio app independently or open the same local business in both. MiniMarket and Budget Manager share a local SQLite database. To move a business to another computer, create an encrypted backup and restore it manually on the destination.
 
-[Download Windows x64 ZIP](https://github.com/omerbenguigui/Budget-System/releases/download/v3.2.0/BudgetManager-3.2.0-win64.zip) · [Watch Studio · 2:52](https://omer-benguigui.impressiveoak17.chatgpt.site/budget.html) · [Chapters](docs/studio-tour.md) · [Hebrew subtitles](docs/studio-tour.he.srt) · [Setup and backup](studio/README.md)
+[Download Windows x64 ZIP](https://github.com/omerbenguigui/Budget-System/releases/download/v3.2.0/BudgetManager-3.2.0-win64.zip) · [Watch Studio · 2:52](https://omerbenguigui.github.io/portfolio/budget.html) · [Chapters](docs/studio-tour.md) · [Hebrew subtitles](docs/studio-tour.he.srt) · [Setup and backup](studio/README.md)
 
-[![Full Budget Manager tour · 2:52](https://raw.githubusercontent.com/omerbenguigui/omerbenguigui/main/previews/Budget-System.png?v=full172)](https://omer-benguigui.impressiveoak17.chatgpt.site/budget.html)
+[![Full Budget Manager tour · 2:52](https://raw.githubusercontent.com/omerbenguigui/omerbenguigui/main/previews/Budget-System.png?v=full172)](https://omerbenguigui.github.io/portfolio/budget.html)
 
 Extract the entire ZIP and run **BudgetManagerStudio.exe**. Leave the terminal open while using the local browser window. Register locally and try the sample business. No cloud account or Python installation is required for offline use.
 
