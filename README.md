@@ -1,6 +1,6 @@
 # Budget Manager 3.2
 
-[Portfolio](https://omerbenguigui.github.io/portfolio/#budget) · [עברית](https://omerbenguigui.github.io/portfolio/he.html#budget) · [Full video · 2:52](https://omerbenguigui.github.io/portfolio/budget.html) · [Direct MP4](https://raw.githubusercontent.com/omerbenguigui/Budget-System/main/docs/studio-tour.mp4) · [LinkedIn](https://www.linkedin.com/in/omer-benguigui-04296835a/)
+[Portfolio](https://omerbenguigui.github.io/portfolio/#budget) · [עברית](https://omerbenguigui.github.io/portfolio/he.html#budget) · [Full video · 2:52](https://omerbenguigui.github.io/portfolio/budget.html) · [Direct MP4](https://raw.githubusercontent.com/omerbenguigui/Budget-System/main/docs/studio-tour.mp4) · [LinkedIn](https://www.linkedin.com/in/omer-benguigui/)
 
 Check monthly income, spending and cash flow, then follow a sale back to the ledger. Set targets, collect debts, schedule costs and calculate overtime and bonuses.
 
